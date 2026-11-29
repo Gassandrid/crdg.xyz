@@ -14,7 +14,9 @@ description: The smallest cart EVER?!!
 > > [!caption] > >
 > > ![[wiki-1784758917817-a6540b7b-Seat.png]]
 >
+>
 > ![[wiki-1795842834122-a73af3e1-image.png]]
+>
 >
 > ### OBJECT Info
 >
@@ -29,7 +31,7 @@ The Micro Cart is a rare cart that has a chance of spawning at the Spawn Island 
 
 ## Function
 
-The race cart can increase its speed to an unlimited capacity, but will tend to glitch out at high speeds, much like the regular cart.
+The micro cart can increase its speed to an unlimited capacity, but will tend to glitch out at high speeds, much like the regular cart.
 
 Can start and stop at the user's demand, with instant acceleration and braking.
 
