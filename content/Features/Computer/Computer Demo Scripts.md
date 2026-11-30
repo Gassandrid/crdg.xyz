@@ -2,7 +2,7 @@
 tags: [computer/demos]
 ---
 
-The **Commodiesel 64** comes bundled with several demo scripts that showcase the computer's capabilities. These scripts demonstrate various features including graphics, sound, sprites, and controller input.
+The **Commodiesel 75** comes bundled with several demo scripts that showcase the computer's capabilities. These scripts demonstrate various features including graphics, sound, sprites, and controller input.
 
 ---
 
@@ -13,11 +13,13 @@ The **Commodiesel 64** comes bundled with several demo scripts that showcase the
 A simple audio demonstration that plays three sequential beeps at different frequencies.
 
 **What it demonstrates:**
+
 - Basic use of the `beep()` function
 - Simple timing with `wait()`
 - Program control with `stop()`
 
 **Code behavior:**
+
 - Plays a 440 Hz tone (A4 note) for 0.5 seconds
 - Waits 0.5 seconds
 - Plays a 523 Hz tone (C5 note) for 0.5 seconds
@@ -34,6 +36,7 @@ A simple audio demonstration that plays three sequential beeps at different freq
 A mesmerizing rainbow gradient animation that continuously scrolls across the entire screen.
 
 **What it demonstrates:**
+
 - Disabling text rendering with `render.text = false`
 - Creating textures with color gradients
 - Sprite scaling and positioning
@@ -41,6 +44,7 @@ A mesmerizing rainbow gradient animation that continuously scrolls across the en
 - Infinite loops for continuous animation
 
 **Code behavior:**
+
 - Creates an 8-pixel wide vertical gradient texture
 - Scales it to fill the entire 100x82 screen
 - Continuously cycles through color values, creating a sliding rainbow effect
@@ -48,8 +52,7 @@ A mesmerizing rainbow gradient animation that continuously scrolls across the en
 
 **Usage:** `run demo.lua`
 
-> [!Tip]
-> This demo is perfect for testing the computer's graphics performance and understanding how texture updates work.
+> [!tip] > This demo is perfect for testing the computer's graphics performance and understanding how texture updates work.
 
 ---
 
@@ -58,6 +61,7 @@ A mesmerizing rainbow gradient animation that continuously scrolls across the en
 An animated character that says "Feed Me!" with synchronized mouth movements and audio.
 
 **What it demonstrates:**
+
 - Complex sprite-based graphics
 - Texture creation using pixel arrays
 - Sprite properties (scale, offset, position)
@@ -66,6 +70,7 @@ An animated character that says "Feed Me!" with synchronized mouth movements and
 - Sprite sheet animation using `sprite.offset`
 
 **Code behavior:**
+
 - Disables text rendering
 - Creates two eye sprites using pixel art
 - Creates an animated mouth sprite with two frames (open/closed)
@@ -74,6 +79,7 @@ An animated character that says "Feed Me!" with synchronized mouth movements and
 - Randomly modulates the pitch of the voice to create variation
 
 **Technical details:**
+
 - Uses white (0xf), red (0x20), and mouth color (0x24) for the face
 - Eyes are 8x5 pixels each with 2x scale
 - Mouth is 8x10 pixels (two 8x5 frames) with 9x4 scale
@@ -88,6 +94,7 @@ An animated character that says "Feed Me!" with synchronized mouth movements and
 A procedurally generated music composition with bass, chords, and percussion.
 
 **What it demonstrates:**
+
 - Multi-channel audio synthesis
 - Using `spawn()` for concurrent audio threads
 - Musical scale programming
@@ -96,12 +103,14 @@ A procedurally generated music composition with bass, chords, and percussion.
 - Drum synthesis using noise channel
 
 **Code behavior:**
+
 - Uses a G major scale: G, A, B, C, D, E, F#
 - **Channel 1 & 2:** Play randomized chord progressions with different octaves and duty cycles
 - **Channel 3:** Plays bass notes using triangle wave, prints notes to console
 - **Channel 4:** Drum machine with kick, hi-hat, and snare patterns
 
 **Musical structure:**
+
 - Speed: 16 beats
 - Bass speed: 8 beats
 - Kick-HiHat-Snare-HiHat rhythm pattern
@@ -110,8 +119,7 @@ A procedurally generated music composition with bass, chords, and percussion.
 
 **Usage:** `run music.lua`
 
-> [!Note]
-> The music loops infinitely. Use the `stop` command to halt playback.
+> [!note] > The music loops infinitely. Use the stop command to halt playback.
 
 ---
 
@@ -120,6 +128,7 @@ A procedurally generated music composition with bass, chords, and percussion.
 A fully-featured Pong game with single-player (vs AI) and two-player modes.
 
 **What it demonstrates:**
+
 - Game development on the Commodiesel 64
 - Controller input handling with `control:Connect()`
 - Pixel-perfect collision detection
@@ -131,6 +140,7 @@ A fully-featured Pong game with single-player (vs AI) and two-player modes.
 - Easter egg (Konami code)
 
 **Features:**
+
 - **1P Mode:** Play against an AI opponent
 - **2P Mode:** Play against another player (requires 2 controllers)
 - Dynamic ball physics with speed increase on paddle hits
@@ -140,6 +150,7 @@ A fully-featured Pong game with single-player (vs AI) and two-player modes.
 - Custom bitmap font rendering for text display
 
 **Controls:**
+
 - **Joystick Up/Down:** Move paddle
 - **Button A (main menu):** Start 1-player game
 - **Button B (main menu):** Start 2-player game
@@ -148,6 +159,7 @@ A fully-featured Pong game with single-player (vs AI) and two-player modes.
 Enter the Konami code during gameplay: ↑ ↑ ↓ ↓ ← → ← → B A Start
 
 **Technical details:**
+
 - Custom font system with character textures
 - Centered text alignment
 - Sprite z-index layering
@@ -164,20 +176,21 @@ Enter the Konami code during gameplay: ↑ ↑ ↓ ↓ ← → ← → B A Start
 A simple sprite demonstration with random movement.
 
 **What it demonstrates:**
+
 - Basic texture creation from pixel data
 - Sprite instantiation
 - Random position generation
 - Simple animation loop
 
 **Code behavior:**
+
 - Creates a 4x4 pixel texture with a simple pattern (red and white colors)
 - Spawns a sprite at position (20, 20)
 - Every second, moves the sprite to a random position on screen
 
 **Usage:** `run s.lua`
 
-> [!Tip]
-> This is a great starting point for understanding sprite basics before building more complex projects.
+> [!tip] > This is a great starting point for understanding sprite basics before building more complex projects.
 
 ---
 
