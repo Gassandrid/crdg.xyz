@@ -13,7 +13,7 @@ acquisition: Event
 > > 
 > >The stands at spawn advertising the latest black friday's gamepasses. 
 
-In CRDG, Black Friday is a yearly event where limited-time game passes colloquially called "miracles" go on sale for the entire day of that year's Black Friday, then again on Cyber Monday. Every year, miracles from previous years are put on sale (sometimes at a higher or lower price) as well as new miracles released on that year and one miracle sold at a much higher price exclusive to that year, meaning that it doesn't return for the proceeding years. 
+In CRDG, Black Friday is a yearly event where limited-time game passes called "miracles" go on sale for the entire day of that year's Black Friday, then again on Cyber Monday. Every year, miracles from previous years are put on sale (sometimes at a higher or lower price) as well as new miracles released on that year and one miracle sold at a much higher price exclusive to that year, meaning that it doesn't return for the proceeding years. 
 
 There have been 10 different miracles sold in-between the game's four different black fridays. After the third black friday, the [[miracle of manifestation]] was converted into a regular game pass due to it becoming a core part of the gameplay. After the fourth black friday, the stands at spawn now allow you to gift miracles to a player in your server of your choice by pressing the "gift it" button.
 
