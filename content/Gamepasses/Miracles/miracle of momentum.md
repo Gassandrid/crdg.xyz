@@ -1,10 +1,16 @@
 ---
 tags:
-  - needs-work/ai-migration
 ---
-
-> [!note] Migrated article
-> This page was ported from the old MediaWiki and cleaned with AI. It may still contain formatting or factual issues; edits are encouraged.
+<div style="display:flex;align-items:center;margin:1em 0;">
+  <div style="color:#b2b7f2;font-size:3.3em;font-family:serif;font-weight:bold;line-height:.8;padding:4px 6px;">“</div>
+  <blockquote style="margin:0;font-style:italic;flex:1;text-align:center;background:none;border:none;padding:0;">
+    Gives you a movement ability bound to [g] or both thumbsticks down on console
+  </blockquote>
+  <div style="color:#b2b7f2;font-size:3.3em;font-family:serif;font-weight:bold;line-height:.8;padding:4px 6px;">„</div>
+</div>
+<div style="text-align:right;margin-top:.25em;">
+  <small>— Description of the <b>miracle of momentum</b> gamepass.</small>
+</div>
 
 > [!infobox|n-th]
 > 
@@ -13,48 +19,24 @@ tags:
 > > [!caption|center wfull txt-s]
 > >
 > >![[MiracleOfMomentumGamepass.png|center]]
-> > Gamepass icon
 > > 
 > > 
+> > The icon for the gamepass.
 > 
-> ### Gamepass info
-> 
-> | Cost | Off Sale (Previous 100) |
-> | --- | --- |
-> | Gives | Leap ability |
 
-Gives player Miracle of momentum, which is also known as "leap". Player can use leap by pressing G, as shown in the icon of said gamepass. 
+The **miracle of momentum** is a gamepass released on November 28th, 2024. When purchased, it allows the player to perform a leap by pressing the **g** key, configurable in the Settings menu.
 
-> [!Info] 
-> This game pass is only avaliable during black friday sale! Active from November 29 till December 3rd
+> [!Info|txt-s right wm-sm] Miracles
+> This gamepass is a [[Black Friday|miracle]], meaning that it can only be purchased during a specific period of time.
 
 ---
-### Usage
+## Usage
 
-To activate the ability, player must press g (on pc), press on special button (on mobile) or hold both joystics at the same time (on console). This will fling the character forward.
+Pressing the designated input (PC: G, Mobile: Button, Controller: Both joysticks down) will make the player perform a short leap. There is an 8 second cooldown before being able to leap again.
 
->![[LeapExample.gif|300x300]]
->Player using miracle of momentum
+>![[LeapExample.gif|354]]
+>
+> A player using the leap ability.
 
-> [!Tip]
-> You can shoot makarov behind yourself in mid-fling to greatly boost yourself and vice versa. This can be used to skip major parts of the game!
-
-## Additional information
-
-![[MiracleOfMomentum.png|156x156px\|alt=The icon for the Miracle of momentum.\|Icon]] ![[DashGif.gif|A gif of a user using the miracle of momentum.]] The miracle of momentum
-is a miracle that allows the user to dash forward. It has been up for
-sale on both [[Black Friday|Black Fridays]],
-with the first time costing 100 Robux and the second time costing 200
-Robux. It is expected to return in the next [[Black Friday|Black Friday]] event.
-
-### Function
-
-By pressing G, the user will be flung forward about 80 studs, with a
-cooldown of approximately 8 seconds. It flings in the direction that the
-player character is facing, not the direction of the camera. Momentum
-does not work when the player is
-[[Destabilization system|destabilized]], it
-also destabilizes the player on use.
-
-When used with the [[Makarov|Makarov]], the miracle
-of momentum's fling can be made much stronger (albeit less accurate)
+> [!Tip|txt-s right wm-sm] Tip
+> The leap ability can be paired with the [[content/Items/Regular Items/Makarov|Makarov]]'s recoil and the [[Cannon|cannon]] to launch yourself extremely far. 
