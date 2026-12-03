@@ -11,16 +11,12 @@ bee honeycomb pasted on each side, with bees swirling around it.
 
 ## Function
 
-If hit quickly, the beehive will fall off of where it is hanging and
-onto the ground. If hit more it will eventually break into 1-12 (13?) [[Honeycomb|honeycombs]] used in beekeeping, and
-releasing the bees. The bees will attack and usually kill everyone
-around before flying into the frames, which are now safe to use. The bee
-repellent lets you not get killed by the bees, which is useful because
-the bees are incredibly violent. They will attempt to kill everyone who
-doesn't have bee repellent. Since most beehive makers have bee
-repellent, they target a random person. The bees are capable of
-exploding fuel tanks and jerry cans. There is no escape once they begin
-attacking a player.
+If hit with enough force, the beehive will fall off of where it is hanging and fall onto the ground. it will eventually break into either 1-3 [[honeycombs]] or 10-12 (13?) [[honeycombs]]. The bees will come out with the honeycombs and will start attacking everyone
+around before flying back into the frames, which will then be safe to use. The [[bee repellent]] lets you not get killed by the bees, which could be useful as the bees are incredibly violent. They will attempt to kill everyone who
+doesn't have bee repellent. Since most beehive makers do have bee
+repellent, they instead fly to other victims. The bees are also capable of
+exploding fuel tanks and jerry cans. There is no way to get rid of them once they begin
+attacking someone. the bees can kill multiple people during its killing spree, so be wary.
 
 ## Spawning
 
@@ -33,10 +29,9 @@ Location                                                              Spawn plac
 
 ---
 
-[[Spawn]]                                     Bottom of the first diesel generator, specifically the one above the spawn.
-[[Bill's Batteries]]   The overhang on the left and right side of the store.
-The Tunnel                                        The inside of the tunnel, hanging from the ceiling.
-[[Cart Dealership]]       Inside the covered area after the gate.
-[[Gas Station]]                   Hanging off the bottom of the rain covers above the pumps.
-Elevator platform                                Clinging to the bottom, almost impossible to collect safely.
-[[Cathedral]]                         Hanging from the scaffolding high up.
+[[Spawn]]:                                     Bottom of the first diesel generator.
+[[Bill's Batteries]]:   The overhang on the left and right side of the store.
+The inside of the tunnel, hanging from the ceiling.
+[[Cart Dealership]]: Inside the covered area after the gate.
+[[Gas Station]]: Hanging off the bottom of the rain covers above the pumps, the bottom of the first floor at the elevator, and at the back of the house, above the [[knife trap]].
+[[Cathedral]]:                         Hanging from the scaffolding, very high up.
