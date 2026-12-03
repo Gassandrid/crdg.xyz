@@ -8,11 +8,11 @@ tags:
 
 The beehive is a natural object in CRDG. It is a sphere with a decal of
 bee honeycomb pasted on each side, with bees swirling around it.
+
 ## Function
 
 If hit quickly, the beehive will fall off of where it is hanging and
-onto the ground. If hit more it will eventually break into 1-12
-[[Honeycomb|honeycombs]] used in beekeeping, and
+onto the ground. If hit more it will eventually break into 1-12 (13?) [[Honeycomb|honeycombs]] used in beekeeping, and
 releasing the bees. The bees will attack and usually kill everyone
 around before flying into the frames, which are now safe to use. The bee
 repellent lets you not get killed by the bees, which is useful because
@@ -29,12 +29,14 @@ Beehives have a rather simple algorithm for spawning. The system waits
 beehive on the bottom of one the possible spawning places in that
 location.
 
-  Location                                                              Spawn place
-  --------------------------------------------------------------------- -----------------------------------------------------------------------------
-  [[Spawn|Spawn]]                                     Bottom of the first diesel generator, specifically the one above the spawn.
-  [[Bill's Batteries|Bill's Batteries]]   The overhang on the left and right side of the store.
-  The Tunnel                                        The inside of the tunnel, hanging from the ceiling.
-  [[Cart Dealership|Cart Dealership]]       Inside the covered area after the gate.
-  [[Gas Station|Gas Station]]                   Hanging off the bottom of the rain covers above the pumps.
-  Elevator platform                                Clinging to the bottom, almost impossible to collect safely.
-  [[Cathedral|Cathedral]]                         Hanging from the scaffolding high up.
+Location                                                              Spawn place
+
+---
+
+[[Spawn]]                                     Bottom of the first diesel generator, specifically the one above the spawn.
+[[Bill's Batteries]]   The overhang on the left and right side of the store.
+The Tunnel                                        The inside of the tunnel, hanging from the ceiling.
+[[Cart Dealership]]       Inside the covered area after the gate.
+[[Gas Station]]                   Hanging off the bottom of the rain covers above the pumps.
+Elevator platform                                Clinging to the bottom, almost impossible to collect safely.
+[[Cathedral]]                         Hanging from the scaffolding high up.
