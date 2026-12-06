@@ -65,6 +65,7 @@ In CRDG, a fluid is a liquid or a gas. Liquids can be heated with a water cooler
 | [[Electric lemonade]] | Obtained by squeezing electric lemons.                                                                                                                                     | Unknown/Unknown         |
 | [[Avocado oil]]       | A mysterious oil obtained through the computer cart brewer. Even though most liquids from it are AI generated, avocado oil is hardcoded into the cart.                     | Unknown/Unknown         |
 | [[AI coffee]]         | Coffee from the computer cart with an AI generated taste and appearance.                                                                                                   | Unknown/Unknown         |
+| [[Hot chocolate]]         | Hot chocolate that tastes good.                                                                                                   | Unknown/Unknown         |
 
 | Gas           | Description                                                                                                          | Condensed    |
 | ------------- | -------------------------------------------------------------------------------------------------------------------- | ------------ |
