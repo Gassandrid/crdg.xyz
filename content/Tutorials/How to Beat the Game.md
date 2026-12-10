@@ -6,7 +6,7 @@ tags:
 > [!note] Migrated article
 > This page was ported from the old MediaWiki and cleaned with AI. It may still contain formatting or factual issues; edits are encouraged.
 
-### Opening note {#opening_note}
+### Opening note {#opening\_note}
 
 This guide details the traps in the game, but does not have information
 on winning when there are people trying to stop you. Depending on what
@@ -19,9 +19,9 @@ Also note that this guide is intended to be performed with a standard
 cart and single passenger cart. Anything more significantly complicates
 moving and makes certain things impossible to do.
 
-### [[Spawn|Spawn]] to Bill's Batteries {#spawn_to_bills_batteries}
+### [[Spawn]] to Bill's Batteries {#spawn\_to\_bills\_batteries}
 
-![[Spawnling.png|A close up of Spawn.]] Getting to
+![[Spawnling.png]] Getting to
 Bill's Batteries is very simple. You just need to ride the cart at a
 safe speed (40 is a good safe speed, 60 is riskier but if you derail you
 can put the cart back on the rails), until you reach the [[Traps#Rails With Holes|rails with holes]] in them
@@ -35,9 +35,9 @@ If you want to save fuel for the next leg of the track and are sure that
 you can do it, simply carry the cart along the rails until you reach
 bill's batteries.
 
-### [[Bill's Batteries|Bill's Batteries]] to [[Cart Dealership|Cart Dealership]] {#bills_batteries_to_cart_dealership}
+### [[Bill's Batteries]] to [[Cart Dealership]] {#bills\_batteries\_to\_cart\_dealership}
 
-![[Bills.png|A close up of Bill's Batteries.]] If you brought
+![[Bills.png]] If you brought
 a second cart or passenger cart, simply place the rusty car battery,
 found in the dumpster on the left side of Bill's Batteries in the cart
 and continue. If you forgot to or neglected to bring a cart, you can
@@ -55,7 +55,7 @@ heavy. After passing the slope, there is a tunnel which doesn't do
 anything, and you just need to maintain a safe speed until you reach the
 [[Traps#Clothes Lines|clothes line]].
 
-If you have [[Glue|Glue]] or the stapler, simply set
+If you have [[Glue]] or the stapler, simply set
 the battery upright in your cart and glue it in. Since there is no
 passenger cart you can get up the hill at a more safe speed, and have
 less risk of derailing or tipping over while doing so.
@@ -73,22 +73,22 @@ degree hot rails are very easy to spot as they are neon orange, but they
 don't damage your cart and you should be fine unless you touch them, so
 I won't mention every occurrence except when it is useful information.
 
-### [[Cart Dealership|Cart Dealership]] Information {#cart_dealership_information}
+### [[Cart Dealership]] Information {#cart\_dealership\_information}
 
-![[Dealership.png|A close up of Cart Dealership.]] The cart
+![[Dealership.png]] The cart
 dealership has 2 luxury cart types, which are the UltraCart™ EX
 SUPERGRIP TRACTION SINGLE-SEAT RaceCart and the CartMaster Deluxe
 Luxury® w/Kitchen. The UltraCart™ has many features, listed on the
-[[Carts|Carts]] page, the most notable being the
+[[Carts]] page, the most notable being the
 rockets to go very fast. The CartMaster® Deluxe doesn't have any
 notable benefits except having 2 seats and the speed buttons changing
 the speed by 2 at a time, which could be seen as a downside. The carts
 will run out of fuel before reaching the Petrol Station, so they are not
 recommended. You can buy a luxury car battery here for 20 robux, but in
-my opinion it isn't worth 20 robux[^1] to save time respawning and
+my opinion it isn't worth 20 robux[1](#user-content-fn-1) to save time respawning and
 getting a car battery this early. It's your money though.
 
-### Cart Dealership to Petrol Station {#cart_dealership_to_petrol_station}
+### Cart Dealership to Petrol Station {#cart\_dealership\_to\_petrol\_station}
 
 You should refuel in the same way that you refuelled at Bill's
 Batteries here, so you don't run out. To progress past the large blast
@@ -113,7 +113,7 @@ to avoid running into the tripwire so that you can trigger it with
 something and pass safely. You can safely touch the wire if you
 immediately jump away. The gun will go off and go through a lengthy
 reload time. Drive through while the gun is reloading (indicated by
-smoke coming out the end.[^2] There is then a stretch of track where the
+smoke coming out the end.[2](#user-content-fn-2) There is then a stretch of track where the
 only obstacle is 1000 degree hot rails, followed by a [[Traps#Piano Trap|piano trap]].
 
 You can pass the piano trap by going at around 60 speed, but a good way
@@ -134,9 +134,9 @@ reset. Press the button to go to floor 2 and put your cart onto the
 rails there. If the doors close, you may have to press 1 again then 2
 again to reopen them.
 
-### [[Gas Station|Petrol Station]] Information {#petrol_station_information}
+### [[Gas Station|Petrol Station]] Information {#petrol\_station\_information}
 
-![[Gas station.png|A close up of the Gas station.]] The petrol
+![[Gas station.png]] The petrol
 station has a lot of hidden things (although they are not hard to find
 if you know where to look). You can visit the page to learn more about
 these. The only things you need to know about it if you are just trying
@@ -149,7 +149,7 @@ attempting something else, such as making golden lemonade or summoning
 Riel, you will probably have already beaten the game, which gives you a
 jerrycan to refuel with at any point.
 
-### Petrol Station to [[Cathedral|Cathedral]] {#petrol_station_to_cathedral}
+### Petrol Station to [[Cathedral]] {#petrol\_station\_to\_cathedral}
 
 The way between the petrol station and cathedral is the most dangerous
 section of the game. It starts off relatively safe, with an [[Traps#Oil Trap|oil trap]] that you don't even need to
@@ -189,50 +189,44 @@ both disguises the yellow peel against the orange rail, and makes
 removal harder if you prefer to dismount the cart to do so. After the
 banana peel is some bumpy rails and ramps. By this point, you are
 probably safe. However, there is a [[Traps#Cannon|large cannon]] which shoots bursts of 4
-explosive projectiles. The cannon is not automated, and requires a
-player to use. I have never seen anyone use the cannon, but if someone
-is there who knows how to use it, you are probably cooked as it has a
-low cooldown and explosive ammo.[^3]
+explosive projectiles with a short cooldown. The cannon is not automated, and requires a
+player to use. While I have not seen anyone use it maliciously, if you come to this point and there is a player there who knows how to use it, there is a high chance you will not be able to pass them to get to the cathedral. [3](#user-content-fn-3)
 
-### End of the journey {#end_of_the_journey}
+### End of the journey {#end\_of\_the\_journey}
 
-![[Cathedral cdrg.png|A close up of the Cathedral.]] Once you
+![[Cathedral cdrg.png]] Once you
 reach the cathedral land, you are safe from traps. However, you are not
 safe from players, although most people at the cathedral will be badge
 hunting, fishing, building or trying to win themselves. To proceed,
 simply walk into the portal inside the building. You will teleport to
 another game.
 
-### Final step {#final_step}
+### Final step {#final\_step}
 
-After going through the portal, you will be taken to the Hall of the
-[[Cart God|Cart God]]. You must ride a cart down a
-straight track to reach the Cart God's chamber. You have 20 lives, and
-while that may seem like a lot, don't waste them. The Cart God is
-difficult for new players.[^4] You must dodge the Cart God's attacks
-until it throws a fuel tanker at you. You are meant to throw it back at
-the Cart God, but an easier method is to carry it to the back of the
-chamber and touch it to the Cart God's ankles. The explosion will not
-damage you. If you are worried about the second and third phase, let
-cart god fill the arena with fuel tankers, and he will damage himself as
-he drifts around, letting you focus on dodging the attacks rather than
-bringing the fuel tankers to him. The Cart God will enter a second phase
-after being hit once with harder, but still reasonable to dodge attacks,
-and upon a second hit, will enter a final phase which is very difficult
-and you must use shift lock to face yourself parallel to its attacks to
-dodge them. After getting a third hit, the Cart God will collapse into a
-black hole and you must jump into the pit, which will have become safe.
-I'm not going to spoil the ending for you, even though I have told you
-about the bossfight already.
+> > After going through the portal, you will be taken to the Hall of the
+> > Cart God where a straight track leads to the Cart God's chamber. You spawn next to a cart spawn and you must connect 2 carts together to have enough fuel to reach the end.
+>
+> > You start with 20 lives that are shown in a display in the top right of your screen and
+> > while that may seem like a lot, don't waste them. The Cart God is
+> > difficult for new players (4). You must dodge the Cart God's attacks
+> > until it throws a fuel tanker at you which you are then meant to throw back at
+> > the Cart God to damage his and send him to his next phase, but an easier method is to carry it to the back of the
+> > chamber and wait until the Cart God comes close enough to touch it to his ankles. The explosion will not
+> > damage you. The Cart God will enter a second phase
+> > after being hit once with harder, but still reasonable to dodge attacks,
+> > and upon a second hit, will enter a final phase which is very difficult
+> > and you must use shift lock to face yourself parallel to its attacks to
+> > dodge them. After getting a third hit, the Cart God will collapse into a
+> > black hole and you must jump into the pit, which will have become safe.
+> > I'm not going to spoil the ending for you, even though I have told you
+> > about the bossfight already.
+>
+> > (also someone please fix this i dont know how to get rid of quote block thingos)
 
-[^1]: approximately 20 sub units of currency, such as 20 pence or 20
-    cents
+## Footnotes
 
-[^2]: Called a barrel, but the gun is so abstract I'm not going to
-    bother using the proper terms.
-
-[^3]: Not sure if I'm allowed to write this, if I'm not please
-    correct.
-
-[^4]: If anyone has fought the Cart God multiple times, please say if it
-    is still hard after winning once
+1. approximately 20 sub units of currency, such as 20 cents or 20 pence. [↩](#user-content-fnref-1)
+2. Called a barrel, but the gun is so abstract I'm not going to bother using the proper terms. [↩](#user-content-fnref-2)
+3. if anyone has experience with players who have done this, please edit this part accodingly.
+4. If anyone has fought the Cart God multiple times, please say if it is still hard even after winning once. [↩](#user-content-fnref-4)
+5. someone please fix this page. i was updating it with new information i had gathered but i dont know how to use this type of wiki's editing tools so i kinda messed it up (links to down here need fixing and removing the quote thingo).
