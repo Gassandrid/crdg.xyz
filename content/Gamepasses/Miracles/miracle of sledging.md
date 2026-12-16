@@ -1,8 +1,8 @@
 ---
-title: New component
-class: component
-acquisition: Component machine
-defaultLocation: Components
+title: Miracle of sledging
+class: Miracle
+acquisition: Black Friday event
+defaultLocation: Miracles
 templateDescription: Component overview, properties, usage, and recipes.
 tags:
   - components/component-machine
@@ -18,12 +18,12 @@ The Miracle of Sledging is a Limited Black Friday Miracle costing 1600 Robux and
 
 ## Properties
 
-> [!infobox|n-th]
-> ## New component
+> [!infobox] > ## New component
+> ![[miracleofsledgingimg.png]]
 >
-> ![[miracleofsledgingimg.png|center]]
 >
-> ### Component Info
+> ### GAMEPASS Info
+>
 >
 > | Type | Combat Miracle |
 > | --- | --- |
