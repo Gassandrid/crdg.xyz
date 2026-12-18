@@ -1,8 +1,8 @@
 ---
-title: New component
-class: component
-acquisition: Component machine
-defaultLocation: Components
+title: Miracle of computing
+class: Miracle
+acquisition: Black Friday event
+defaultLocation: miracles
 templateDescription: Component overview, properties, usage, and recipes.
 tags:
   - components/component-machine
@@ -14,9 +14,7 @@ dateAdded:
 
 ## Overview
 
-Describe what the component does and where it is found.
-
-Copy its infobox values into the matching frontmatter properties, and set image to an image wikilink. Keep type separate from acquisition, which describes how the component is obtained. Leave unknown values blank.
+You spawn in a computer and pc monitor and speaker (optional) then you can either read the manual on the right side
 
 ## Properties
 
@@ -44,7 +42,7 @@ black friday 2025 (ITEMS ADDED TO COLLECTIBLE INVENTORY) Congratulations on your
 
 Your Commodiesel 64 is bundled with everything you need to begin computing immediately:
 
-- PC Monitor
-- PC Speaker
+- PC Monitor and PC speaker
+- Computer
 - 10 GPIO Expansions
 - 2 Computer Joysticks
