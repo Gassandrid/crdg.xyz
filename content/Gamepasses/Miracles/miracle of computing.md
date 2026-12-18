@@ -22,17 +22,19 @@ You spawn in a computer and pc monitor and speaker (optional) then you can eithe
 > ![[miracleofcomputingimg.png]]
 >
 >
-> ### Gamepass Info
+> ### Component Info
 >
 >
 > | Type | Miscellaneous Miracle |
 > | --- | --- |
 > | **Usage** | Coding functions into a computer |
-> | **Date Added** | november 27 2025 |
+> | **Date Added** |  |
 
 ## Usage
 
-Coding fishers radars decor
+Computing
+
+Explain common uses, behavior, and important limitations.
 
 ## Gamepass Description
 
