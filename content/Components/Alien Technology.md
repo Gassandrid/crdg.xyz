@@ -41,6 +41,7 @@ mouse tracker                                                       tracks the c
 - **Printer**
 - **Forcefield**
 - **Tractor Beam**
+- **(note, I found out for an alien component that there's a triangle thingy and whenever you activate it it works like a hockey puck on ice I don't know what is officially called.)**
 
 ## Footnotes
 
