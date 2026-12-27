@@ -25,8 +25,7 @@ To craft this component you will need the following:
 
 ## Properties
 
-Mouse control
-Holdable
+Mouse control Holdable
 Activation upon the left mouse button being clicked.
 
 > [!infobox] > ## Trigger Pointer
