@@ -29,6 +29,8 @@ Drank liquids
 10. Liquid smoke: It tastes resinous and ashy and makes my mouth hurt 😡
 11. Liquid Nitrogen: It tastes cold.☺️
 12. Gasoline: It tastes extremely bitter and painful .☺️
+13. Unboiled Sap: It tastes like wood and water
+14. Boiled Sap:It tastes like sweet maple
 
 ---
 
@@ -45,7 +47,7 @@ Smelled gasses
 
 1. Smoke: It smells like nothing but makes me lightheaded... 😡
 2. Diesel gas: It smells like a gas station ☺️
-3. Steam: It doesn't smell like anything 😡
+3. Steam: It doesn't smell like anything
 
 ---
 
