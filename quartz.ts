@@ -1,4 +1,5 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
+import GameScripts from "./quartz/components/GameScripts"
 import WikiEditor from "./quartz/components/WikiEditor"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
 
@@ -7,7 +8,11 @@ const loadedLayout = await loadQuartzLayout()
 const contentLayout = loadedLayout.byPageType.content ?? {}
 loadedLayout.byPageType.content = {
   ...contentLayout,
-  beforeBody: [...(contentLayout.beforeBody ?? loadedLayout.defaults.beforeBody ?? []), WikiEditor()],
+  beforeBody: [
+    ...(contentLayout.beforeBody ?? loadedLayout.defaults.beforeBody ?? []),
+    WikiEditor(),
+    GameScripts(),
+  ],
 }
 
 config.plugins.emitters = config.plugins.emitters.filter(

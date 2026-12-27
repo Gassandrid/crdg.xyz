@@ -1,0 +1,448 @@
+@use "../variables.scss" as *;
+
+// The wiki as a place in the game: the page is sky, the article is an island in it,
+// and the sidebars are the game's translucent menus.
+
+$stud-day: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Crect width='22' height='22' fill='%234fae5a'/%3E%3Crect x='5' y='6' width='12' height='12' rx='2.5' fill='%23327d3d'/%3E%3Crect x='5' y='4.5' width='12' height='12' rx='2.5' fill='%2368c573'/%3E%3C/svg%3E";
+$stud-night: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Crect width='22' height='22' fill='%231f4a2c'/%3E%3Crect x='5' y='6' width='12' height='12' rx='2.5' fill='%2312301c'/%3E%3Crect x='5' y='4.5' width='12' height='12' rx='2.5' fill='%232b6239'/%3E%3C/svg%3E";
+// A standard cart from above: slate tub, yellow seat, white console with its green dial.
+$cart: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 30'%3E%3Cpath fill='%23d8d7dc' d='M0 5h22v4H0zm0 8h22v4H0zm0 8h22v4H0z'/%3E%3Cpath fill='%2356545f' d='M1.5 3h19v26h-19z'/%3E%3Cpath fill='%23e9d64a' d='M4 0h14v4H4zm2 7h10v9H6z'/%3E%3Cpath fill='%23e9e9ec' d='M4 19h14v6H4z'/%3E%3Cpath fill='%2319d42a' d='M9 19h4v6H9z'/%3E%3Cpath fill='%23e3221c' d='M5 20h3l-1.5 4zm9 4h3l-1.5-4z'/%3E%3C/svg%3E";
+
+:root {
+  --sky: #5f89bb;
+  --menu: rgb(31 34 40 / 78%);
+  --stud: url("#{$stud-day}");
+}
+
+:root[saved-theme="dark"] {
+  --sky: #14203c;
+  --menu: rgb(10 13 22 / 78%);
+  --stud: url("#{$stud-night}");
+}
+
+body {
+  background: var(--sky);
+
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: url("/static/sky-day.webp") center / cover;
+  }
+
+  :root[saved-theme="dark"] &::before {
+    background-image: url("/static/sky-night.webp");
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+thead {
+  // Archivo Black has one weight; never let the browser fake a bolder one.
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+.page > #quartz-body {
+  column-gap: 1.5rem;
+
+  // The island: an article slab standing on a studded baseplate.
+  .center {
+    box-sizing: border-box;
+    margin: 2rem 0 0;
+    --gutter: clamp(1rem, 3vw, 2.25rem);
+    padding: 0 var(--gutter);
+    background: var(--light);
+
+    &::after {
+      content: "";
+      display: block;
+      height: 66px;
+      margin: 2rem calc(-1 * var(--gutter)) 0;
+      background: var(--stud) center top;
+    }
+
+    @media all and ($mobile) {
+      margin-inline: -1rem;
+      min-width: calc(100% + 2rem);
+      max-width: none;
+    }
+  }
+
+  .page-header {
+    margin-top: 1.75rem;
+  }
+
+  // Section breaks are a length of rail.
+  .center hr {
+    height: 16px;
+    margin: 2rem 0;
+    border: 0;
+    background:
+      linear-gradient(#77757c 0 0) 0 3px / 100% 2px no-repeat,
+      linear-gradient(#77757c 0 0) 0 11px / 100% 2px no-repeat,
+      repeating-linear-gradient(90deg, #7a4531 0 6px, transparent 6px 20px);
+  }
+
+  // Menus over the sky
+  .sidebar {
+    --dark: #fff;
+    --darkgray: #eceef2;
+    --gray: #b5bac6;
+    --lightgray: rgb(255 255 255 / 22%);
+    --secondary: #fff;
+    --tertiary: #f0dc4a;
+    --light: #22252c;
+    --highlight: rgb(255 255 255 / 12%);
+    color: var(--darkgray);
+    padding-block: 2rem;
+    gap: 1rem;
+
+    @media all and not ($desktop) {
+      padding-inline: 0;
+    }
+  }
+
+  .sidebar :is(.explorer, .toc, .graph, .backlinks) {
+    box-sizing: border-box;
+    padding: 0.8rem 1rem;
+    background: var(--menu);
+    border-radius: 4px;
+  }
+
+  // On phones the explorer is a slide-over with its own background.
+  @media all and ($mobile) {
+    .sidebar.left {
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-inline: -1rem;
+      padding: 1rem;
+    }
+
+    .explorer-content {
+      padding-inline: 1rem;
+    }
+
+    .sidebar .explorer {
+      padding: 0;
+      background: none;
+    }
+
+    .page-title {
+      font-size: 1.5rem;
+    }
+  }
+
+  .sidebar :is(h2, h3):not(.page-title) {
+    margin: 0;
+    font: 600 1.05rem var(--bodyFont);
+  }
+
+  .explorer .folder-container :is(a, button, .folder-title) {
+    font-family: var(--bodyFont);
+    font-weight: 600;
+  }
+
+  .page-title {
+    font-size: 1.9rem;
+    line-height: 1.05;
+
+    a {
+      color: #fff;
+      text-shadow: 0 1px 8px rgb(0 0 0 / 35%);
+    }
+  }
+
+  footer {
+    --darkgray: #fff;
+    --secondary: #fff;
+    opacity: 1;
+    margin: 0;
+    text-shadow: 0 1px 5px rgb(0 0 0 / 45%);
+  }
+}
+
+// Table of contents as a track. Rail you have ridden over is 1000 degrees.
+.right.sidebar .toc ul.toc-content.overflow {
+  --cart: 0px;
+  padding-left: 34px;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 2px;
+    width: 22px;
+    background:
+      linear-gradient(var(--rail) 0 0) 4px 0 / 3px 100% no-repeat,
+      linear-gradient(var(--rail) 0 0) 15px 0 / 3px 100% no-repeat,
+      repeating-linear-gradient(#7a4531 0 4px, transparent 4px 13px);
+  }
+
+  &::before {
+    --rail: #a6a4ac;
+    height: calc(100% - 8px);
+  }
+
+  &::after {
+    --rail: #ff4a2e;
+    height: calc(var(--cart) - 4px);
+  }
+
+  .toc-cart {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 2px;
+    width: 24px;
+    height: 32px;
+    margin: -16px 0 0 -1px;
+    background: url("#{$cart}") center / contain no-repeat;
+    transform: translateY(var(--cart));
+  }
+
+  > li > a {
+    overflow-wrap: anywhere;
+    opacity: 0.72;
+
+    &.in-view {
+      opacity: 1;
+    }
+  }
+
+  &:not(:has(.toc-cart)) {
+    padding-left: 0;
+
+    &::before,
+    &::after {
+      content: none;
+    }
+  }
+}
+
+// Infoboxes borrow the black plates of the anniversary poster.
+.page .callout[data-callout="infobox"] {
+  border: 4px solid #0c0c10;
+  border-radius: 0;
+
+  h2,
+  h3 {
+    color: #fff;
+    background: #0c0c10;
+  }
+}
+
+.jerry-can {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  width: 52px;
+  height: 52px;
+
+  &[hidden] {
+    display: none;
+  }
+
+  button {
+    display: block;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: grab;
+    touch-action: none;
+
+    &:active {
+      cursor: grabbing;
+    }
+
+    &:focus-visible {
+      outline: 3px solid #f0dc4a;
+    }
+  }
+
+  svg {
+    height: 52px;
+    pointer-events: none;
+  }
+}
+
+.blast {
+  position: fixed;
+  inset: 0;
+  z-index: 29;
+  overflow: hidden;
+  pointer-events: none;
+
+  i {
+    position: absolute;
+    // Faceted like the low-poly fireballs in the game
+    clip-path: polygon(30% 2%, 72% 6%, 98% 38%, 90% 78%, 56% 99%, 16% 88%, 1% 48%);
+  }
+}
+
+// Missing pages are Cart Ride Hell.
+body[data-slug="404"] {
+  background: #7d0d05;
+
+  #{":root[saved-theme]"} &::before {
+    background:
+      linear-gradient(rgb(120 8 0 / 82%), rgb(255 60 10 / 78%) 62%, transparent 62%),
+      url("/static/sky-day.webp") center top / cover;
+  }
+
+  #quartz-body .center {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: none;
+
+    &::after {
+      content: none;
+    }
+
+    > hr {
+      display: none;
+    }
+  }
+
+  #quartz-body {
+    padding: 0;
+
+    footer {
+      display: none;
+    }
+  }
+}
+
+.hell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  color: #fff;
+
+  .hell-ground {
+    position: absolute;
+    inset: 62vh -60vw 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Crect width='44' height='44' fill='%23a4625a'/%3E%3Crect x='10' y='12' width='24' height='24' rx='5' fill='%236e352f'/%3E%3Crect x='10' y='9' width='24' height='24' rx='5' fill='%23bd7a71'/%3E%3C/svg%3E");
+    transform: perspective(420px) rotateX(58deg) scale(1.6);
+    transform-origin: top;
+  }
+
+  .hell-sign {
+    position: relative;
+    z-index: 1;
+    margin-top: 10vh;
+    padding: 1.6rem 2rem;
+    width: min(30rem, 84vw);
+    box-sizing: border-box;
+    background: #6b1208;
+    border: 6px solid #3a0a05;
+    text-align: center;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: calc(50% - 11px);
+      width: 22px;
+      height: max(8rem, 24vh);
+      background: #3a0a05;
+    }
+  }
+
+  h1 {
+    margin: 0 0 0.8rem;
+    font:
+      400 clamp(1.9rem, 5vw, 2.8rem) / 1.1 "Times New Roman",
+      Times,
+      serif;
+    color: #ffe3b8;
+  }
+
+  p {
+    margin: 0 0 1.1rem;
+    font-size: 1.15rem;
+    color: #fff;
+  }
+
+  .hell-sign a {
+    display: inline-block;
+    padding: 0.5rem 1.2rem;
+    color: #111;
+    background: #f0dc4a;
+    border-radius: 3px;
+  }
+
+  .hell-track {
+    position: absolute;
+    inset: auto 0 9vh;
+    height: 30px;
+    background:
+      linear-gradient(#77757c 0 0) 0 4px / 100% 5px no-repeat,
+      repeating-linear-gradient(90deg, #4a241a 0 14px, transparent 14px 44px) 0 9px / 100% 9px
+        no-repeat;
+
+    // Speed 5, and it cannot be changed.
+    svg {
+      position: absolute;
+      bottom: 24px;
+      left: 0;
+      width: 104px;
+      animation: hell-cart 34s linear infinite;
+    }
+
+    svg + svg {
+      animation-delay: -17s;
+    }
+  }
+
+  .hell-tube {
+    position: absolute;
+    bottom: 27vh;
+    width: clamp(60px, 9vw, 130px);
+    transform-origin: 50% 100%;
+    animation: hell-tube 1.3s ease-in-out infinite alternate;
+
+    &:nth-of-type(2) {
+      animation-delay: -0.7s;
+    }
+  }
+}
+
+@keyframes hell-cart {
+  from {
+    transform: translateX(-120px);
+  }
+
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+@keyframes hell-tube {
+  from {
+    transform: rotate(-9deg) skewX(8deg);
+  }
+
+  to {
+    transform: rotate(10deg) skewX(-9deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hell svg {
+    animation-play-state: paused !important;
+  }
+}

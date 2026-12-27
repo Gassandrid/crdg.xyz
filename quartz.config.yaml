@@ -17,29 +17,31 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
+      header:
+        name: Archivo Black
+        weights: [400]
       body: Source Sans Pro
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#f3f4f6"
+        lightgray: "#d9dbe0"
+        gray: "#94969f"
+        darkgray: "#3b3a45"
+        dark: "#15151a"
+        secondary: "#14569c"
+        tertiary: "#d01b14"
+        highlight: rgba(20, 86, 156, 0.1)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#191c26"
+        lightgray: "#353a48"
+        gray: "#717688"
+        darkgray: "#d3d6df"
+        dark: "#f2f3f6"
+        secondary: "#8db9ee"
+        tertiary: "#ff7a62"
+        highlight: rgba(141, 185, 238, 0.14)
         textHighlight: "#b3aa0288"
 plugins:
   - source: github:quartz-community/created-modified-date
@@ -101,6 +103,10 @@ plugins:
     order: 92
   - source: github:quartz-community/fonts
     enabled: true
+    options:
+      header:
+        name: Archivo Black
+        weights: [400]
   - source: github:quartz-community/remove-draft
     enabled: true
   - source: github:quartz-community/explicit-publish
